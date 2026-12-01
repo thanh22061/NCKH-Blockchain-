@@ -1,0 +1,88 @@
+# ==============================================================================
+# Dependencies & Package Managers (Node.js / npm workspaces)
+# ==============================================================================
+node_modules/
+.npm/
+.pnp
+.pnp.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local tool / sandbox cache (Hardhat, npm)
+.cache/
+
+# ==============================================================================
+# Blockchain / Hardhat (Solidity build outputs & coverage)
+# ==============================================================================
+blockchain/artifacts/
+blockchain/cache/
+blockchain/coverage/
+blockchain/coverage.json
+blockchain/typechain/
+blockchain/typechain-types/
+gas-report.txt
+
+# ==============================================================================
+# Frontend (React + Vite)
+# ==============================================================================
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+*.local
+
+# ==============================================================================
+# Python (Scripts for dataset, charts, and docs generation)
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ==============================================================================
+# Environment variables & Keys (NEVER commit real private keys)
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================================================================
+# Logs, Temporary & Office Lock Files
+# ==============================================================================
+*.log
+*.tmp
+*.temp
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# ==============================================================================
+# OS & IDE / Editor
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# ==============================================================================
+# AI Assistant / Agent Config (Local workspace rules & skills)
+# ==============================================================================
+.agents/
+GEMINI.md

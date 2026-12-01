@@ -1,0 +1,21 @@
+{
+  "name": "p2p-energy-trading-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hệ thống giao dịch năng lượng ngang hàng (P2P Energy Trading) phi tập trung trên nền tảng Blockchain tích hợp IoT Smart Meter",
+  "workspaces": [
+    "blockchain",
+    "iot-simulator",
+    "frontend"
+  ],
+  "scripts": {
+    "compile": "npm --workspace=blockchain run compile",
+    "test": "npm --workspace=blockchain run test",
+    "benchmark": "npm --workspace=blockchain run benchmark",
+    "chain": "npm --workspace=blockchain run node",
+    "deploy": "npm --workspace=blockchain run deploy:local",
+    "iot": "npm --workspace=iot-simulator run start",
+    "web": "npm --workspace=frontend run dev",
+    "build:web": "npm --workspace=frontend run build"
+  }
+}
